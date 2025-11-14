@@ -1,0 +1,81 @@
+{
+  "nyu_main": {
+    "ping": {
+      "host": "www.nyu.edu",
+      "count": 10,
+      "min": 36.91,
+      "max": 54.636,
+      "avg": 41.5259,
+      "median": 41.2885,
+      "stddev": 5.216522009708939,
+      "unit": "ms"
+    },
+    "http": {
+      "url": "https://www.nyu.edu",
+      "count": 5,
+      "min": 140.52081108093262,
+      "max": 156.46600723266602,
+      "avg": 148.40259552001953,
+      "median": 150.84600448608398,
+      "stddev": 7.361152190590345,
+      "unit": "ms"
+    }
+  },
+  "microsoft_entra": {
+    "ping": {
+      "host": "login.microsoftonline.com",
+      "count": 10,
+      "min": 72.172,
+      "max": 76.742,
+      "avg": 74.3922,
+      "median": 74.2235,
+      "stddev": 1.771622345008476,
+      "unit": "ms"
+    },
+    "http": {
+      "url": "https://login.microsoftonline.com",
+      "count": 5,
+      "min": 774.2869853973389,
+      "max": 912.3201370239258,
+      "avg": 861.7288112640381,
+      "median": 880.8689117431641,
+      "stddev": 56.752615903960375,
+      "unit": "ms"
+    }
+  },
+  "duo_asia": {},
+  "aws_us_east": {
+    "ping": {
+      "host": "ec2.us-east-1.amazonaws.com",
+      "count": 10,
+      "min": 245.628,
+      "max": 339.503,
+      "avg": 280.9948,
+      "median": 261.745,
+      "stddev": 40.2600877263492,
+      "unit": "ms"
+    }
+  },
+  "china_local": {
+    "ping": {
+      "host": "www.baidu.com",
+      "count": 10,
+      "min": 11.857,
+      "max": 26.593,
+      "avg": 17.2614,
+      "median": 17.240499999999997,
+      "stddev": 4.043948406089167,
+      "unit": "ms"
+    },
+    "http": {
+      "url": "https://www.baidu.com",
+      "count": 5,
+      "min": 72.96180725097656,
+      "max": 102.1718978881836,
+      "avg": 79.86774444580078,
+      "median": 73.6849308013916,
+      "stddev": 12.582484703943116,
+      "unit": "ms"
+    }
+  }
+}
